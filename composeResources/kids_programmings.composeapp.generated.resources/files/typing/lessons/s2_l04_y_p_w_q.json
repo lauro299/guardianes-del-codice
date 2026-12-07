@@ -1,0 +1,53 @@
+{
+  "id": "s2_l04_y_p_w_q",
+  "sanctuary": "TOP_BOTTOM_ROWS",
+  "order": 4,
+  "title": {
+    "es": "Las plumas del quetzal: Y, P, W y Q",
+    "en": "Quetzal feathers: Y, P, W and Q"
+  },
+  "civilization": "MAYA",
+  "enemies": [
+    "CAMAZOTZ",
+    "NAHUAL"
+  ],
+  "newKeys": "ypwq",
+  "allowedKeys": "fjdkslañgheirutoypwq",
+  "phases": [
+    {
+      "kind": "LETTERS",
+      "keys": "NEW",
+      "length": {
+        "min": 1,
+        "max": 1
+      },
+      "count": 8
+    },
+    {
+      "kind": "LETTERS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 1,
+        "max": 2
+      },
+      "count": 10
+    },
+    {
+      "kind": "WORDS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 3,
+        "max": 6
+      },
+      "count": 10
+    }
+  ],
+  "uppercase": false,
+  "accents": false,
+  "punctuation": false,
+  "speedStep": 4,
+  "fixedGlyphs": {
+    "es": [],
+    "en": []
+  }
+}

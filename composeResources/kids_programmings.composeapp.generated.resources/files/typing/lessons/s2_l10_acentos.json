@@ -1,0 +1,60 @@
+{
+  "id": "s2_l10_acentos",
+  "sanctuary": "TOP_BOTTOM_ROWS",
+  "order": 10,
+  "title": {
+    "es": "La canción del pingüino: acentos",
+    "en": "The penguin's song: accents"
+  },
+  "civilization": "INCA",
+  "enemies": [
+    "NAHUAL",
+    "CAMAZOTZ"
+  ],
+  "newKeys": "áéíóúü",
+  "allowedKeys": "fjdkslañgheirutoypwqcmvnbzx,. áéíóúü",
+  "phases": [
+    {
+      "kind": "LETTERS",
+      "keys": "NEW",
+      "length": {
+        "min": 1,
+        "max": 1
+      },
+      "count": 8
+    },
+    {
+      "kind": "WORDS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 3,
+        "max": 8
+      },
+      "count": 12
+    },
+    {
+      "kind": "PHRASES",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 8,
+        "max": 20
+      },
+      "count": 6
+    }
+  ],
+  "uppercase": true,
+  "accents": true,
+  "punctuation": true,
+  "speedStep": 6,
+  "fixedGlyphs": {
+    "es": [
+      "canción",
+      "pingüino",
+      "búho",
+      "árbol",
+      "cóndor",
+      "jaguar"
+    ],
+    "en": []
+  }
+}

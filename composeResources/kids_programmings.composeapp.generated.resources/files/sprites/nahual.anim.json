@@ -1,0 +1,28 @@
+{
+    "frameSize": 256,
+    "poses": {
+        "attack": {
+            "frames": 4,
+            "fps": 12.0,
+            "loop": false,
+            "hitFrame": 2
+        },
+        "defeat": {
+            "frames": 3,
+            "loop": false
+        },
+        "hurt": {
+            "frames": 3,
+            "fps": 10.0,
+            "loop": false
+        },
+        "idle": {
+            "frames": 4,
+            "fps": 6.0
+        },
+        "walk": {
+            "frames": 8,
+            "fps": 10.0
+        }
+    }
+}

@@ -1,0 +1,4 @@
+blocklist_en.json
+blocklist_es.json
+words_en.json
+words_es.json

@@ -1,0 +1,156 @@
+{
+    "id": "01_mexica_despertar_jaguar",
+    "number": 1,
+    "title": "1. El Despertar del Guerrero Jaguar",
+    "civilization": "MEXICA",
+    "story": "En la gran calzada de Tenochtitlan, Balam debe recoger las dos piedras de Chalchihuitl (Jade) y llegar al Altar del Sol.",
+    "concept": "Secuencias básicas (Moverse paso a paso)",
+    "gridWidth": 7,
+    "gridHeight": 5,
+    "heroStart": {
+        "x": 1,
+        "y": 2,
+        "speciesId": "JAGUAR_WARRIOR",
+        "hp": 100
+    },
+    "goal": {
+        "x": 5,
+        "y": 2,
+        "requireAllGems": true,
+        "requireDefeatAllEnemies": false
+    },
+    "tiles": [
+        {
+            "x": 0,
+            "y": 0,
+            "kind": "WALL"
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "kind": "WALL"
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "kind": "WALL"
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "kind": "WALL"
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "kind": "WALL"
+        },
+        {
+            "x": 5,
+            "y": 0,
+            "kind": "WALL"
+        },
+        {
+            "x": 6,
+            "y": 0,
+            "kind": "WALL"
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "kind": "WATER"
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "kind": "WATER"
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "kind": "SPIKES"
+        },
+        {
+            "x": 5,
+            "y": 2,
+            "kind": "EXIT"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "kind": "WATER"
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "kind": "WATER"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "kind": "SPIKES"
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "kind": "WALL"
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "kind": "WALL"
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "kind": "WALL"
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "kind": "WALL"
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "kind": "WALL"
+        },
+        {
+            "x": 5,
+            "y": 4,
+            "kind": "WALL"
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "kind": "WALL"
+        }
+    ],
+    "gems": [
+        {
+            "x": 2,
+            "y": 2
+        },
+        {
+            "x": 4,
+            "y": 2
+        }
+    ],
+    "enemies": [
+        {
+            "id": "chaneque_guardia",
+            "speciesId": "CHANEQUE",
+            "x": 3,
+            "y": 1,
+            "hp": 25,
+            "damage": 15
+        }
+    ],
+    "starterCodeEs": "// Guía a Balam 4 pasos a la derecha hasta el Altar del Sol\nheroe.derecha()\nheroe.derecha()\n",
+    "starterCodeEn": "// Move Balam 4 steps right to the Sun Altar\nhero.moveRight()\nhero.moveRight()\n",
+    "optimalLines": 2,
+    "hints": {
+        "hint9yo": "Necesitas avanzar 4 casillas hacia la derecha por la calzada central. ¡Agrega dos veces más `heroe.derecha()` o usa `heroe.derecha(4)`!",
+        "hint12yo": "Para ganar 3 estrellas de jade, usa `heroe.derecha(4)` o un bucle `repetir(4) { heroe.derecha() }`."
+    }
+}

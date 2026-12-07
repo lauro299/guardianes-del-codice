@@ -1,0 +1,53 @@
+{
+  "id": "s1_l06_repaso_fila_base",
+  "sanctuary": "HOME_ROW",
+  "order": 6,
+  "title": {
+    "es": "Repaso de la Fila Base",
+    "en": "Home Row review"
+  },
+  "civilization": "MIXTECA",
+  "enemies": [
+    "NAHUAL",
+    "CHANEQUE"
+  ],
+  "newKeys": "",
+  "allowedKeys": "fjdkslañgh",
+  "phases": [
+    {
+      "kind": "LETTERS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 1,
+        "max": 2
+      },
+      "count": 10
+    },
+    {
+      "kind": "WORDS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 2,
+        "max": 5
+      },
+      "count": 12
+    },
+    {
+      "kind": "WORDS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 3,
+        "max": 6
+      },
+      "count": 12
+    }
+  ],
+  "uppercase": false,
+  "accents": false,
+  "punctuation": false,
+  "speedStep": 2,
+  "fixedGlyphs": {
+    "es": [],
+    "en": []
+  }
+}

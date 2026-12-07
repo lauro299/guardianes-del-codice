@@ -1,0 +1,16 @@
+{
+  "name": "Guardianes del Códice",
+  "short_name": "Códice",
+  "description": "Aprende a programar y a escribir en los templos Mexica, Maya, Mixteca e Inca.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f3d33",
+  "theme_color": "#0f3d33",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

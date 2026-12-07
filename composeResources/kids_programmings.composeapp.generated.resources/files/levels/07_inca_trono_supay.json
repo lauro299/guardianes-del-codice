@@ -1,0 +1,78 @@
+{
+    "id": "07_inca_trono_supay",
+    "number": 7,
+    "title": "7. El Desafío Final de Supay en el Uku Pacha",
+    "civilization": "INCA",
+    "story": "En las profundidades volcánicas de los Andes, Supay, señor del Uku Pacha, protege los últimos Soles de Oro. ¡Demuestra todo tu dominio del código!",
+    "concept": "Jefe Final: Bucles Anidados, Saltos y Combate",
+    "gridWidth": 8,
+    "gridHeight": 6,
+    "heroStart": {
+        "x": 1,
+        "y": 3,
+        "speciesId": "INCA_CHASQUI",
+        "hp": 120
+    },
+    "goal": {
+        "x": 6,
+        "y": 3,
+        "requireAllGems": true,
+        "requireDefeatAllEnemies": true
+    },
+    "tiles": [
+        {
+            "x": 2,
+            "y": 3,
+            "kind": "SPIKES"
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "kind": "WALL"
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "kind": "WALL"
+        }
+    ],
+    "gems": [
+        {
+            "x": 3,
+            "y": 3
+        },
+        {
+            "x": 5,
+            "y": 1
+        },
+        {
+            "x": 5,
+            "y": 5
+        }
+    ],
+    "enemies": [
+        {
+            "id": "chaneque_guard",
+            "speciesId": "CHANEQUE",
+            "x": 4,
+            "y": 3,
+            "hp": 25,
+            "damage": 15
+        },
+        {
+            "id": "supay_boss",
+            "speciesId": "SUPAY",
+            "x": 6,
+            "y": 3,
+            "hp": 100,
+            "damage": 30
+        }
+    ],
+    "starterCodeEs": "// 1. Salta las espinas iniciales\nheroe.saltarDerecha()\n// 2. Derrota al guardián y recoge los Soles de Oro\n",
+    "starterCodeEn": "// 1. Jump over the initial spikes\nhero.jumpRight()\n// 2. Defeat the guard and collect the Golden Suns\n",
+    "optimalLines": 12,
+    "hints": {
+        "hint9yo": "Primero usa `heroe.saltarDerecha()` para caer en (3,3). Luego ataca al Chaneque en (4,3), avanza a la columna 5 para subir y bajar por las gemas, ¡y finalmente ataca a Supay varias veces!",
+        "hint12yo": "Usa `mientras (heroe.hayEnemigo()) { heroe.atacar() }` frente a Supay en (5,3) para derrotarlo sin importar cuánta vida tenga según la dificultad."
+    }
+}

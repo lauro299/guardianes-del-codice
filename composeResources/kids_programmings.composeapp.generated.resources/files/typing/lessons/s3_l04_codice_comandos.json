@@ -1,0 +1,35 @@
+{
+  "id": "s3_l04_codice_comandos",
+  "sanctuary": "WORDS_PHRASES_CODE",
+  "order": 4,
+  "title": {
+    "es": "Códice: comandos del héroe",
+    "en": "Codex: hero commands"
+  },
+  "civilization": "INCA",
+  "enemies": [
+    "SUPAY",
+    "TZITZIMIMEH"
+  ],
+  "newKeys": "()",
+  "allowedKeys": "fjdkslañgheirutoypwqcmvnbzx,. áéíóúü()",
+  "phases": [
+    {
+      "kind": "CODE",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 6,
+        "max": 30
+      },
+      "count": 12
+    }
+  ],
+  "uppercase": true,
+  "accents": true,
+  "punctuation": true,
+  "speedStep": 7,
+  "fixedGlyphs": {
+    "es": [],
+    "en": []
+  }
+}

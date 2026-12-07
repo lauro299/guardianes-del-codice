@@ -1,0 +1,61 @@
+{
+    "id": "04_inca_puente_qhapaq_nan",
+    "number": 4,
+    "title": "4. El Salto del Chasqui en los Andes",
+    "civilization": "INCA",
+    "story": "En el camino real hacia Machu Picchu hay grietas con espinas de obsidiana. Inti debe saltar sobre ellas con agilidad.",
+    "concept": "Saltos y Bucles (`heroe.saltar()`)",
+    "gridWidth": 8,
+    "gridHeight": 5,
+    "heroStart": {
+        "x": 0,
+        "y": 2,
+        "speciesId": "INCA_CHASQUI",
+        "hp": 100
+    },
+    "goal": {
+        "x": 7,
+        "y": 2,
+        "requireAllGems": true,
+        "requireDefeatAllEnemies": false
+    },
+    "tiles": [
+        {
+            "x": 1,
+            "y": 2,
+            "kind": "SPIKES"
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "kind": "SPIKES"
+        },
+        {
+            "x": 5,
+            "y": 2,
+            "kind": "SPIKES"
+        }
+    ],
+    "gems": [
+        {
+            "x": 2,
+            "y": 2
+        },
+        {
+            "x": 4,
+            "y": 2
+        },
+        {
+            "x": 6,
+            "y": 2
+        }
+    ],
+    "enemies": [],
+    "starterCodeEs": "// Salta sobre las 3 trampas de espinas y da un paso final\nrepetir(3) {\n    heroe.saltarDerecha()\n}\n",
+    "starterCodeEn": "// Jump over the 3 spike traps and take one final step\nrepeat(3) {\n    hero.jumpRight()\n}\n",
+    "optimalLines": 4,
+    "hints": {
+        "hint9yo": "Cada `heroe.saltarDerecha()` avanza 2 casillas saltando los pinchos. Después de 3 saltos estarás en la casilla 6: ¡solo te falta un `heroe.derecha()` al final!",
+        "hint12yo": "Combina `repetir(3) { heroe.saltarDerecha() }` con un `heroe.derecha()` fuera del bucle para llegar a (7, 2)."
+    }
+}

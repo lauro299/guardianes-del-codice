@@ -1,0 +1,45 @@
+{
+  "id": "s3_l06_gran_reto",
+  "sanctuary": "WORDS_PHRASES_CODE",
+  "order": 6,
+  "title": {
+    "es": "El gran reto de Supay",
+    "en": "Supay's grand challenge"
+  },
+  "civilization": "INCA",
+  "enemies": [
+    "SUPAY",
+    "TZITZIMIMEH",
+    "NAHUAL"
+  ],
+  "newKeys": "",
+  "allowedKeys": "fjdkslañgheirutoypwqcmvnbzx,. áéíóúü(){}0123456789",
+  "phases": [
+    {
+      "kind": "PHRASES",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 16,
+        "max": 40
+      },
+      "count": 6
+    },
+    {
+      "kind": "CODE",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 8,
+        "max": 40
+      },
+      "count": 6
+    }
+  ],
+  "uppercase": true,
+  "accents": true,
+  "punctuation": true,
+  "speedStep": 9,
+  "fixedGlyphs": {
+    "es": [],
+    "en": []
+  }
+}

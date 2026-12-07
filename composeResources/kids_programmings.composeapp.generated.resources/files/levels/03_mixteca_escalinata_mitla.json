@@ -1,0 +1,81 @@
+{
+    "id": "03_mixteca_escalinata_mitla",
+    "number": 3,
+    "title": "3. Las Grecas Sagradas de Mitla",
+    "civilization": "MIXTECA",
+    "story": "Ocho Venado asciende por las escalinatas en zigzag del palacio de Mitla. ¡Observa el patrón que se repite!",
+    "concept": "Bucles (`repetir(n) { ... }`)",
+    "gridWidth": 8,
+    "gridHeight": 6,
+    "heroStart": {
+        "x": 1,
+        "y": 4,
+        "speciesId": "MIXTEC_ARCHER",
+        "hp": 100
+    },
+    "goal": {
+        "x": 4,
+        "y": 1,
+        "requireAllGems": true,
+        "requireDefeatAllEnemies": false
+    },
+    "tiles": [
+        {
+            "x": 1,
+            "y": 3,
+            "kind": "WALL"
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "kind": "WALL"
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "kind": "WALL"
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "kind": "WALL"
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "kind": "WALL"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "kind": "WALL"
+        },
+        {
+            "x": 5,
+            "y": 2,
+            "kind": "WALL"
+        }
+    ],
+    "gems": [
+        {
+            "x": 2,
+            "y": 4
+        },
+        {
+            "x": 3,
+            "y": 3
+        },
+        {
+            "x": 4,
+            "y": 2
+        }
+    ],
+    "enemies": [],
+    "starterCodeEs": "// Sube la escalinata repitiendo el patrón 3 veces\nrepetir(3) {\n    heroe.derecha()\n    heroe.arriba()\n}\n",
+    "starterCodeEn": "// Climb the stairs by repeating the pattern 3 times\nrepeat(3) {\n    hero.moveRight()\n    hero.moveUp()\n}\n",
+    "optimalLines": 4,
+    "hints": {
+        "hint9yo": "¡El código inicial ya casi está listo! Pulsa 'Ejecutar Códice' para ver cómo funciona el bloque `repetir(3)`.",
+        "hint12yo": "Observa cómo un bloque `repetir(3)` reduce 6 comandos individuales a solo 3 líneas efectivas."
+    }
+}

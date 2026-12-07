@@ -1,0 +1,35 @@
+{
+  "id": "s3_l02_frases_cortas",
+  "sanctuary": "WORDS_PHRASES_CODE",
+  "order": 2,
+  "title": {
+    "es": "Frases del códice",
+    "en": "Codex phrases"
+  },
+  "civilization": "MAYA",
+  "enemies": [
+    "TZITZIMIMEH",
+    "NAHUAL"
+  ],
+  "newKeys": "",
+  "allowedKeys": "fjdkslañgheirutoypwqcmvnbzx,. áéíóúü",
+  "phases": [
+    {
+      "kind": "PHRASES",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 12,
+        "max": 24
+      },
+      "count": 12
+    }
+  ],
+  "uppercase": true,
+  "accents": true,
+  "punctuation": true,
+  "speedStep": 7,
+  "fixedGlyphs": {
+    "es": [],
+    "en": []
+  }
+}

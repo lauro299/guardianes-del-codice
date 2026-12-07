@@ -1,0 +1,83 @@
+{
+    "id": "06_mexica_eclipse_tzitzimimeh",
+    "number": 6,
+    "title": "6. El Eclipse de los Tzitzimimeh",
+    "civilization": "MEXICA",
+    "story": "Durante el eclipse solar, un espectro estelar Tzitzimimeh y un Nahual custodian el Códice Borbónico en lo alto de la pirámide.",
+    "concept": "Navegación 2D y Combate Táctico",
+    "gridWidth": 8,
+    "gridHeight": 6,
+    "heroStart": {
+        "x": 1,
+        "y": 4,
+        "speciesId": "JAGUAR_WARRIOR",
+        "hp": 100
+    },
+    "goal": {
+        "x": 6,
+        "y": 1,
+        "requireAllGems": true,
+        "requireDefeatAllEnemies": true
+    },
+    "tiles": [
+        {
+            "x": 3,
+            "y": 4,
+            "kind": "WALL"
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "kind": "WALL"
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "kind": "WALL"
+        },
+        {
+            "x": 5,
+            "y": 3,
+            "kind": "SPIKES"
+        }
+    ],
+    "gems": [
+        {
+            "x": 1,
+            "y": 1
+        },
+        {
+            "x": 4,
+            "y": 1
+        },
+        {
+            "x": 6,
+            "y": 4
+        }
+    ],
+    "enemies": [
+        {
+            "id": "nahual_1",
+            "speciesId": "NAHUAL",
+            "x": 2,
+            "y": 1,
+            "hp": 50,
+            "damage": 20
+        },
+        {
+            "id": "tzitzi_1",
+            "speciesId": "TZITZIMIMEH",
+            "x": 6,
+            "y": 2,
+            "hp": 75,
+            "damage": 25
+        }
+    ],
+    "starterCodeEs": "// Sube por el flanco izquierdo, vence al Nahual y rodea el muro\nheroe.arriba(3)\n",
+    "starterCodeEn": "// Climb the left flank, defeat the Nahual, and go around the wall\nhero.moveUp(3)\n",
+    "optimalLines": 10,
+    "hints": {
+        "hint9yo": "Sube 3 pasos (`heroe.arriba(3)`), ataca al Nahual a tu derecha, avanza hasta (6, 4) para tomar el jade de abajo y luego sube al altar.",
+        "hint12yo": "Planea la ruta para recoger los 3 jades (1,1), (4,1) y (6,4) evitando los pinchos en (5,3) o saltándolos."
+    }
+}

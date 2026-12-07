@@ -1,0 +1,123 @@
+{
+    "id": "05_maya_caverna_camazotz",
+    "number": 5,
+    "title": "5. La Caverna de Camazotz en Xibalbá",
+    "civilization": "MAYA",
+    "story": "Dos murciélagos gigantes Camazotz vigilan el corredor subterráneo de Xibalbá. Usa condicionales dentro de tu bucle para atacar cuando haya un enemigo.",
+    "concept": "Condicionales (`si (heroe.hayEnemigo())`) + Bucles",
+    "gridWidth": 8,
+    "gridHeight": 5,
+    "heroStart": {
+        "x": 1,
+        "y": 2,
+        "speciesId": "MAYA_SAGE",
+        "hp": 100
+    },
+    "goal": {
+        "x": 6,
+        "y": 2,
+        "requireAllGems": true,
+        "requireDefeatAllEnemies": true
+    },
+    "tiles": [
+        {
+            "x": 1,
+            "y": 1,
+            "kind": "WALL"
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "kind": "WALL"
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "kind": "WALL"
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "kind": "WALL"
+        },
+        {
+            "x": 5,
+            "y": 1,
+            "kind": "WALL"
+        },
+        {
+            "x": 6,
+            "y": 1,
+            "kind": "WALL"
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "kind": "WALL"
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "kind": "WALL"
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "kind": "WALL"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "kind": "WALL"
+        },
+        {
+            "x": 5,
+            "y": 3,
+            "kind": "WALL"
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "kind": "WALL"
+        }
+    ],
+    "gems": [
+        {
+            "x": 2,
+            "y": 2
+        },
+        {
+            "x": 4,
+            "y": 2
+        },
+        {
+            "x": 6,
+            "y": 2
+        }
+    ],
+    "enemies": [
+        {
+            "id": "camazotz_1",
+            "speciesId": "CAMAZOTZ",
+            "x": 3,
+            "y": 2,
+            "hp": 50,
+            "damage": 20
+        },
+        {
+            "id": "camazotz_2",
+            "speciesId": "CAMAZOTZ",
+            "x": 5,
+            "y": 2,
+            "hp": 50,
+            "damage": 20
+        }
+    ],
+    "starterCodeEs": "// Recorre el pasillo y ataca cada vez que un Camazotz te bloquee\nrepetir(5) {\n    si (heroe.hayEnemigo()) {\n        heroe.atacar()\n        heroe.atacar()\n    }\n    heroe.derecha()\n}\n",
+    "starterCodeEn": "// Walk the corridor and attack whenever Camazotz blocks the way\nrepeat(5) {\n    if (hero.hasEnemy()) {\n        hero.attack()\n        hero.attack()\n    }\n    hero.moveRight()\n}\n",
+    "optimalLines": 6,
+    "hints": {
+        "hint9yo": "Si un Camazotz sigue de pie después de un ataque, pon otro `heroe.atacar()` dentro del bloque `si (heroe.hayEnemigo())`.",
+        "hint12yo": "En dificultad Tlatoani (1.5x PV), cada Camazotz tiene 75 PV (3 golpes). Puedes anidar `mientras (heroe.hayEnemigo()) { heroe.atacar() }` antes de avanzar."
+    }
+}

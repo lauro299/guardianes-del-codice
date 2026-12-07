@@ -1,0 +1,52 @@
+{
+  "id": "s1_l03_s_l",
+  "sanctuary": "HOME_ROW",
+  "order": 3,
+  "title": {
+    "es": "El sendero de la selva: S y L",
+    "en": "Jungle path: S and L"
+  },
+  "civilization": "MAYA",
+  "enemies": [
+    "CHANEQUE"
+  ],
+  "newKeys": "sl",
+  "allowedKeys": "fjdksl",
+  "phases": [
+    {
+      "kind": "LETTERS",
+      "keys": "NEW",
+      "length": {
+        "min": 1,
+        "max": 1
+      },
+      "count": 8
+    },
+    {
+      "kind": "LETTERS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 1,
+        "max": 2
+      },
+      "count": 10
+    },
+    {
+      "kind": "SYLLABLES",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 2,
+        "max": 3
+      },
+      "count": 10
+    }
+  ],
+  "uppercase": false,
+  "accents": false,
+  "punctuation": false,
+  "speedStep": 1,
+  "fixedGlyphs": {
+    "es": [],
+    "en": []
+  }
+}

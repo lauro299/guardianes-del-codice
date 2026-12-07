@@ -1,0 +1,44 @@
+{
+  "id": "s2_l08_signos_espacio",
+  "sanctuary": "TOP_BOTTOM_ROWS",
+  "order": 8,
+  "title": {
+    "es": "Comas, puntos y espacios",
+    "en": "Commas, periods and spaces"
+  },
+  "civilization": "MIXTECA",
+  "enemies": [
+    "CAMAZOTZ",
+    "NAHUAL"
+  ],
+  "newKeys": ",. ",
+  "allowedKeys": "fjdkslañgheirutoypwqcmvnbzx,. ",
+  "phases": [
+    {
+      "kind": "WORDS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 3,
+        "max": 7
+      },
+      "count": 10
+    },
+    {
+      "kind": "PHRASES",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 8,
+        "max": 16
+      },
+      "count": 8
+    }
+  ],
+  "uppercase": false,
+  "accents": false,
+  "punctuation": true,
+  "speedStep": 5,
+  "fixedGlyphs": {
+    "es": [],
+    "en": []
+  }
+}

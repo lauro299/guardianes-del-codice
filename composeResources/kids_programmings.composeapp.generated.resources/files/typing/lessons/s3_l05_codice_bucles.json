@@ -1,0 +1,36 @@
+{
+  "id": "s3_l05_codice_bucles",
+  "sanctuary": "WORDS_PHRASES_CODE",
+  "order": 5,
+  "title": {
+    "es": "Códice: bucles de poder",
+    "en": "Codex: power loops"
+  },
+  "civilization": "INCA",
+  "enemies": [
+    "SUPAY",
+    "TZITZIMIMEH",
+    "CAMAZOTZ"
+  ],
+  "newKeys": "{}0123456789",
+  "allowedKeys": "fjdkslañgheirutoypwqcmvnbzx,. áéíóúü(){}0123456789",
+  "phases": [
+    {
+      "kind": "CODE",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 8,
+        "max": 40
+      },
+      "count": 10
+    }
+  ],
+  "uppercase": true,
+  "accents": true,
+  "punctuation": true,
+  "speedStep": 8,
+  "fixedGlyphs": {
+    "es": [],
+    "en": []
+  }
+}

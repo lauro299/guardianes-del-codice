@@ -1,0 +1,7 @@
+01_mexica_despertar_jaguar.json
+02_maya_travesura_alux.json
+03_mixteca_escalinata_mitla.json
+04_inca_puente_qhapaq_nan.json
+05_maya_caverna_camazotz.json
+06_mexica_eclipse_tzitzimimeh.json
+07_inca_trono_supay.json

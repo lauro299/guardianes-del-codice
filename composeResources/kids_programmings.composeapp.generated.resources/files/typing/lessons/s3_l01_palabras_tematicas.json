@@ -1,0 +1,56 @@
+{
+  "id": "s3_l01_palabras_tematicas",
+  "sanctuary": "WORDS_PHRASES_CODE",
+  "order": 1,
+  "title": {
+    "es": "Palabras del Anáhuac",
+    "en": "Words of Anahuac"
+  },
+  "civilization": "MEXICA",
+  "enemies": [
+    "TZITZIMIMEH",
+    "CAMAZOTZ"
+  ],
+  "newKeys": "",
+  "allowedKeys": "fjdkslañgheirutoypwqcmvnbzx,. áéíóúü",
+  "phases": [
+    {
+      "kind": "WORDS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 4,
+        "max": 10
+      },
+      "count": 12
+    },
+    {
+      "kind": "PHRASES",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 10,
+        "max": 20
+      },
+      "count": 8
+    }
+  ],
+  "uppercase": true,
+  "accents": true,
+  "punctuation": true,
+  "speedStep": 6,
+  "fixedGlyphs": {
+    "es": [
+      "chocolate",
+      "aguacate",
+      "tomate",
+      "quetzal",
+      "cacao"
+    ],
+    "en": [
+      "chocolate",
+      "avocado",
+      "tomato",
+      "quetzal",
+      "cacao"
+    ]
+  }
+}

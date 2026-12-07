@@ -1,0 +1,54 @@
+{
+  "id": "s2_l07_b_z_x",
+  "sanctuary": "TOP_BOTTOM_ROWS",
+  "order": 7,
+  "title": {
+    "es": "El brillo de la obsidiana: B, Z y X",
+    "en": "Obsidian shine: B, Z and X"
+  },
+  "civilization": "MIXTECA",
+  "enemies": [
+    "NAHUAL",
+    "CAMAZOTZ",
+    "CHANEQUE"
+  ],
+  "newKeys": "bzx",
+  "allowedKeys": "fjdkslañgheirutoypwqcmvnbzx",
+  "phases": [
+    {
+      "kind": "LETTERS",
+      "keys": "NEW",
+      "length": {
+        "min": 1,
+        "max": 1
+      },
+      "count": 8
+    },
+    {
+      "kind": "LETTERS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 1,
+        "max": 2
+      },
+      "count": 10
+    },
+    {
+      "kind": "WORDS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 3,
+        "max": 7
+      },
+      "count": 10
+    }
+  ],
+  "uppercase": false,
+  "accents": false,
+  "punctuation": false,
+  "speedStep": 5,
+  "fixedGlyphs": {
+    "es": [],
+    "en": []
+  }
+}

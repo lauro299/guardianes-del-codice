@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Guardianes del Códice</title>
+    <meta name="theme-color" content="#0f3d33">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Códice">
+    <style>
+        html, body {
+            margin: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: #0f3d33;
+        }
+
+        #loading, #unsupported {
+            position: fixed;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            padding: 24px;
+            box-sizing: border-box;
+            color: #f3ead2;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            text-align: center;
+        }
+
+        #loading h1, #unsupported h1 {
+            margin: 0;
+            font-size: clamp(1.6rem, 5vw, 2.6rem);
+            color: #e9c46a;
+        }
+
+        #loading p, #unsupported p {
+            margin: 0;
+            max-width: 32rem;
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        .glyph {
+            width: 56px;
+            height: 56px;
+            border: 6px solid #2a9d8f;
+            border-top-color: #e9c46a;
+            border-radius: 50%;
+            animation: spin 1.1s linear infinite;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .glyph { animation: none; }
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        #unsupported { display: none; }
+    </style>
+</head>
+<body>
+<div id="loading" role="status" aria-live="polite">
+    <div class="glyph" aria-hidden="true"></div>
+    <h1>Guardianes del Códice</h1>
+    <p>Abriendo el códice…</p>
+</div>
+
+<div id="unsupported" role="alert">
+    <h1>Este navegador no puede abrir el juego</h1>
+    <p>
+        Guardianes del Códice necesita un navegador actualizado: Chrome o Edge 119 o más nuevo,
+        Firefox 120 o más nuevo, o Safari 18.2 o más nuevo. Pide a un adulto que actualice el navegador
+        o que abra el juego en otro.
+    </p>
+</div>
+
+<script>
+    // Kotlin/Wasm needs WebAssembly GC. A tiny module declaring a GC struct type only validates where it's supported.
+    (function () {
+        var gcModule = new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 95, 1, 120, 0]);
+        var supported = false;
+        try {
+            supported = typeof WebAssembly === "object" && WebAssembly.validate(gcModule);
+        } catch (e) {
+            supported = false;
+        }
+
+        function showUnsupported() {
+            var loading = document.getElementById("loading");
+            if (loading) loading.remove();
+            document.getElementById("unsupported").style.display = "flex";
+        }
+
+        if (!supported) {
+            showUnsupported();
+            return;
+        }
+        var script = document.createElement("script");
+        script.src = "webApp.js";
+        script.onerror = showUnsupported;
+        document.body.appendChild(script);
+    })();
+</script>
+</body>
+</html>

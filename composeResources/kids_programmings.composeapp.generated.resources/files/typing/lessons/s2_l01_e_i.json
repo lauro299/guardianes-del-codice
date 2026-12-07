@@ -1,0 +1,52 @@
+{
+  "id": "s2_l01_e_i",
+  "sanctuary": "TOP_BOTTOM_ROWS",
+  "order": 1,
+  "title": {
+    "es": "Los ojos del Camazotz: E e I",
+    "en": "Camazotz eyes: E and I"
+  },
+  "civilization": "MAYA",
+  "enemies": [
+    "CAMAZOTZ"
+  ],
+  "newKeys": "ei",
+  "allowedKeys": "fjdkslañghei",
+  "phases": [
+    {
+      "kind": "LETTERS",
+      "keys": "NEW",
+      "length": {
+        "min": 1,
+        "max": 1
+      },
+      "count": 8
+    },
+    {
+      "kind": "LETTERS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 1,
+        "max": 2
+      },
+      "count": 10
+    },
+    {
+      "kind": "WORDS",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 3,
+        "max": 6
+      },
+      "count": 10
+    }
+  ],
+  "uppercase": false,
+  "accents": false,
+  "punctuation": false,
+  "speedStep": 3,
+  "fixedGlyphs": {
+    "es": [],
+    "en": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+    "id": "02_maya_travesura_alux",
+    "number": 2,
+    "title": "2. El Chaneque del Cenote Sagrado",
+    "civilization": "MAYA",
+    "story": "Un travieso Chaneque (Alux) ha bloqueado el sendero hacia el observatorio de Chichén Itzá. ¡Derrótalo y recupera el Cacao Sagrado!",
+    "concept": "Combate y Secuencias (`heroe.atacar()`)",
+    "gridWidth": 7,
+    "gridHeight": 5,
+    "heroStart": {
+        "x": 1,
+        "y": 2,
+        "speciesId": "MAYA_SAGE",
+        "hp": 100
+    },
+    "goal": {
+        "x": 5,
+        "y": 2,
+        "requireAllGems": true,
+        "requireDefeatAllEnemies": true
+    },
+    "tiles": [
+        {
+            "x": 2,
+            "y": 1,
+            "kind": "WATER"
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "kind": "WATER"
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "kind": "WATER"
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "kind": "WATER"
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "kind": "WATER"
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "kind": "WATER"
+        }
+    ],
+    "gems": [
+        {
+            "x": 2,
+            "y": 2
+        },
+        {
+            "x": 4,
+            "y": 2
+        }
+    ],
+    "enemies": [
+        {
+            "id": "chaneque_1",
+            "speciesId": "CHANEQUE",
+            "x": 3,
+            "y": 2,
+            "hp": 25,
+            "damage": 15
+        }
+    ],
+    "starterCodeEs": "// Avanza hasta el Chaneque, atácalo y continúa al altar\nheroe.derecha()\nheroe.atacar()\n",
+    "starterCodeEn": "// Move up to the Chaneque, attack it, and continue to the altar\nhero.moveRight()\nhero.attack()\n",
+    "optimalLines": 5,
+    "hints": {
+        "hint9yo": "Primero avanza 1 paso a la derecha, usa `heroe.atacar()` para vencer al Chaneque y luego avanza 3 pasos más a la derecha.",
+        "hint12yo": "En modo Tlatoani el Chaneque tiene más vida: atácalo dos veces seguidas o usa un bucle antes de avanzar a (5, 2)."
+    }
+}

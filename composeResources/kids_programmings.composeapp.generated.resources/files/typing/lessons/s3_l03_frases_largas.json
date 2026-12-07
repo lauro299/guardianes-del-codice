@@ -1,0 +1,36 @@
+{
+  "id": "s3_l03_frases_largas",
+  "sanctuary": "WORDS_PHRASES_CODE",
+  "order": 3,
+  "title": {
+    "es": "Las leyendas del Mayab",
+    "en": "Legends of the Mayab"
+  },
+  "civilization": "MAYA",
+  "enemies": [
+    "TZITZIMIMEH",
+    "CAMAZOTZ",
+    "NAHUAL"
+  ],
+  "newKeys": "",
+  "allowedKeys": "fjdkslañgheirutoypwqcmvnbzx,. áéíóúü",
+  "phases": [
+    {
+      "kind": "PHRASES",
+      "keys": "ALLOWED",
+      "length": {
+        "min": 16,
+        "max": 30
+      },
+      "count": 10
+    }
+  ],
+  "uppercase": true,
+  "accents": true,
+  "punctuation": true,
+  "speedStep": 7,
+  "fixedGlyphs": {
+    "es": [],
+    "en": []
+  }
+}
