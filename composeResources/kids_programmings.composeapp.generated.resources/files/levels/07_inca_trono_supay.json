@@ -1,10 +1,19 @@
 {
     "id": "07_inca_trono_supay",
     "number": 7,
-    "title": "7. El Desafío Final de Supay en el Uku Pacha",
+    "title": {
+        "es": "7. El Desafío Final de Supay en el Uku Pacha",
+        "en": "7. Supay's Final Trial in Uku Pacha"
+    },
     "civilization": "INCA",
-    "story": "En las profundidades volcánicas de los Andes, Supay, señor del Uku Pacha, protege los últimos Soles de Oro. ¡Demuestra todo tu dominio del código!",
-    "concept": "Jefe Final: Bucles Anidados, Saltos y Combate",
+    "story": {
+        "es": "En las profundidades volcánicas de los Andes, Supay, señor del Uku Pacha, protege los últimos Soles de Oro. ¡Demuestra todo tu dominio del código!",
+        "en": "In the volcanic depths of the Andes, Supay, lord of Uku Pacha, guards the last Golden Suns. Show everything you've learned about coding!"
+    },
+    "concept": {
+        "es": "Jefe Final: Bucles Anidados, Saltos y Combate",
+        "en": "Final Boss: Nested Loops, Jumps & Combat"
+    },
     "gridWidth": 8,
     "gridHeight": 6,
     "heroStart": {
@@ -72,7 +81,13 @@
     "starterCodeEn": "// 1. Jump over the initial spikes\nhero.jumpRight()\n// 2. Defeat the guard and collect the Golden Suns\n",
     "optimalLines": 12,
     "hints": {
-        "hint9yo": "Primero usa `heroe.saltarDerecha()` para caer en (3,3). Luego ataca al Chaneque en (4,3), avanza a la columna 5 para subir y bajar por las gemas, ¡y finalmente ataca a Supay varias veces!",
-        "hint12yo": "Usa `mientras (heroe.hayEnemigo()) { heroe.atacar() }` frente a Supay en (5,3) para derrotarlo sin importar cuánta vida tenga según la dificultad."
+        "hint9yo": {
+            "es": "Primero usa `heroe.saltarDerecha()` para caer en (3,3). Luego ataca al Chaneque en (4,3), avanza a la columna 5 para subir y bajar por las gemas, ¡y finalmente ataca a Supay varias veces!",
+            "en": "First use `hero.jumpRight()` to land on (3,3). Attack the Chaneque at (4,3), step to column 5 to grab the top and bottom gems, and then strike Supay several times!"
+        },
+        "hint12yo": {
+            "es": "Usa `mientras (heroe.hayEnemigo()) { heroe.atacar() }` frente a Supay en (5,3) para derrotarlo sin importar cuánta vida tenga según la dificultad.",
+            "en": "Use `while (hero.hasEnemy()) { hero.attack() }` facing Supay from (5,3) to defeat him no matter how much HP he has."
+        }
     }
 }

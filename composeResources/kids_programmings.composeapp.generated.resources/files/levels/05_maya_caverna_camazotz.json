@@ -1,10 +1,19 @@
 {
     "id": "05_maya_caverna_camazotz",
     "number": 5,
-    "title": "5. La Caverna de Camazotz en Xibalbá",
+    "title": {
+        "es": "5. La Caverna de Camazotz en Xibalbá",
+        "en": "5. Camazotz's Cavern in Xibalbá"
+    },
     "civilization": "MAYA",
-    "story": "Dos murciélagos gigantes Camazotz vigilan el corredor subterráneo de Xibalbá. Usa condicionales dentro de tu bucle para atacar cuando haya un enemigo.",
-    "concept": "Condicionales (`si (heroe.hayEnemigo())`) + Bucles",
+    "story": {
+        "es": "Dos murciélagos gigantes Camazotz vigilan el corredor subterráneo de Xibalbá. Usa condicionales dentro de tu bucle para atacar cuando haya un enemigo.",
+        "en": "Two giant Camazotz bats guard the underground corridor of Xibalbá. Use conditionals inside your loop to strike whenever an enemy appears."
+    },
+    "concept": {
+        "es": "Condicionales (`si (heroe.hayEnemigo())`) + Bucles",
+        "en": "Conditionals (`if (hero.hasEnemy())`) + Loops"
+    },
     "gridWidth": 8,
     "gridHeight": 5,
     "heroStart": {
@@ -117,7 +126,13 @@
     "starterCodeEn": "// Walk the corridor and attack whenever Camazotz blocks the way\nrepeat(5) {\n    if (hero.hasEnemy()) {\n        hero.attack()\n        hero.attack()\n    }\n    hero.moveRight()\n}\n",
     "optimalLines": 6,
     "hints": {
-        "hint9yo": "Si un Camazotz sigue de pie después de un ataque, pon otro `heroe.atacar()` dentro del bloque `si (heroe.hayEnemigo())`.",
-        "hint12yo": "En dificultad Tlatoani (1.5x PV), cada Camazotz tiene 75 PV (3 golpes). Puedes anidar `mientras (heroe.hayEnemigo()) { heroe.atacar() }` antes de avanzar."
+        "hint9yo": {
+            "es": "Si un Camazotz sigue de pie después de un ataque, pon otro `heroe.atacar()` dentro del bloque `si (heroe.hayEnemigo())`.",
+            "en": "If a Camazotz is still standing after one hit, add another `hero.attack()` inside your `if (hero.hasEnemy())` block."
+        },
+        "hint12yo": {
+            "es": "En dificultad Tlatoani (1.5x PV), cada Camazotz tiene 75 PV (3 golpes). Puedes anidar `mientras (heroe.hayEnemigo()) { heroe.atacar() }` antes de avanzar.",
+            "en": "On Tlatoani difficulty (1.5x HP), each Camazotz has 75 HP (3 hits). Nest `while (hero.hasEnemy()) { hero.attack() }` before moving forward."
+        }
     }
 }

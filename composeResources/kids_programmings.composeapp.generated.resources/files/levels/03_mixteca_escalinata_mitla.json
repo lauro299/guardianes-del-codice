@@ -1,10 +1,19 @@
 {
     "id": "03_mixteca_escalinata_mitla",
     "number": 3,
-    "title": "3. Las Grecas Sagradas de Mitla",
+    "title": {
+        "es": "3. Las Grecas Sagradas de Mitla",
+        "en": "3. The Sacred Frets of Mitla"
+    },
     "civilization": "MIXTECA",
-    "story": "Ocho Venado asciende por las escalinatas en zigzag del palacio de Mitla. ¡Observa el patrón que se repite!",
-    "concept": "Bucles (`repetir(n) { ... }`)",
+    "story": {
+        "es": "Ocho Venado asciende por las escalinatas en zigzag del palacio de Mitla. ¡Observa el patrón que se repite!",
+        "en": "Ocho Venado climbs the zigzag stairways of the palace of Mitla. Spot the pattern that repeats!"
+    },
+    "concept": {
+        "es": "Bucles (`repetir(n) { ... }`)",
+        "en": "Loops (`repeat(n) { ... }`)"
+    },
     "gridWidth": 8,
     "gridHeight": 6,
     "heroStart": {
@@ -75,7 +84,13 @@
     "starterCodeEn": "// Climb the stairs by repeating the pattern 3 times\nrepeat(3) {\n    hero.moveRight()\n    hero.moveUp()\n}\n",
     "optimalLines": 4,
     "hints": {
-        "hint9yo": "¡El código inicial ya casi está listo! Pulsa 'Ejecutar Códice' para ver cómo funciona el bloque `repetir(3)`.",
-        "hint12yo": "Observa cómo un bloque `repetir(3)` reduce 6 comandos individuales a solo 3 líneas efectivas."
+        "hint9yo": {
+            "es": "¡El código inicial ya casi está listo! Pulsa 'Ejecutar Códice' para ver cómo funciona el bloque `repetir(3)`.",
+            "en": "The starter code is almost ready! Tap 'Run Codex' to see how the `repeat(3)` block works."
+        },
+        "hint12yo": {
+            "es": "Observa cómo un bloque `repetir(3)` reduce 6 comandos individuales a solo 3 líneas efectivas.",
+            "en": "Notice how a `repeat(3)` block shrinks 6 separate commands down to just 3 lines of code."
+        }
     }
 }

@@ -1,10 +1,19 @@
 {
     "id": "04_inca_puente_qhapaq_nan",
     "number": 4,
-    "title": "4. El Salto del Chasqui en los Andes",
+    "title": {
+        "es": "4. El Salto del Chasqui en los Andes",
+        "en": "4. The Chasqui's Leap in the Andes"
+    },
     "civilization": "INCA",
-    "story": "En el camino real hacia Machu Picchu hay grietas con espinas de obsidiana. Inti debe saltar sobre ellas con agilidad.",
-    "concept": "Saltos y Bucles (`heroe.saltar()`)",
+    "story": {
+        "es": "En el camino real hacia Machu Picchu hay grietas con espinas de obsidiana. Inti debe saltar sobre ellas con agilidad.",
+        "en": "On the royal Qhapaq Ñan toward Machu Picchu there are pits with obsidian spikes. Inti must leap right over them!"
+    },
+    "concept": {
+        "es": "Saltos y Bucles (`heroe.saltar()`)",
+        "en": "Jumping & Loops (`hero.jump()`)"
+    },
     "gridWidth": 8,
     "gridHeight": 5,
     "heroStart": {
@@ -55,7 +64,13 @@
     "starterCodeEn": "// Jump over the 3 spike traps and take one final step\nrepeat(3) {\n    hero.jumpRight()\n}\n",
     "optimalLines": 4,
     "hints": {
-        "hint9yo": "Cada `heroe.saltarDerecha()` avanza 2 casillas saltando los pinchos. Después de 3 saltos estarás en la casilla 6: ¡solo te falta un `heroe.derecha()` al final!",
-        "hint12yo": "Combina `repetir(3) { heroe.saltarDerecha() }` con un `heroe.derecha()` fuera del bucle para llegar a (7, 2)."
+        "hint9yo": {
+            "es": "Cada `heroe.saltarDerecha()` avanza 2 casillas saltando los pinchos. Después de 3 saltos estarás en la casilla 6: ¡solo te falta un `heroe.derecha()` al final!",
+            "en": "Each `hero.jumpRight()` leaps 2 tiles over the spikes. After 3 jumps you'll land on tile 6: you only need one `hero.moveRight()` at the end!"
+        },
+        "hint12yo": {
+            "es": "Combina `repetir(3) { heroe.saltarDerecha() }` con un `heroe.derecha()` fuera del bucle para llegar a (7, 2).",
+            "en": "Combine `repeat(3) { hero.jumpRight() }` with one `hero.moveRight()` after the loop to reach (7, 2)."
+        }
     }
 }

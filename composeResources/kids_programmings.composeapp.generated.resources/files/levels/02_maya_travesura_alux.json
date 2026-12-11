@@ -1,10 +1,19 @@
 {
     "id": "02_maya_travesura_alux",
     "number": 2,
-    "title": "2. El Chaneque del Cenote Sagrado",
+    "title": {
+        "es": "2. El Chaneque del Cenote Sagrado",
+        "en": "2. The Chaneque of the Sacred Cenote"
+    },
     "civilization": "MAYA",
-    "story": "Un travieso Chaneque (Alux) ha bloqueado el sendero hacia el observatorio de Chichén Itzá. ¡Derrótalo y recupera el Cacao Sagrado!",
-    "concept": "Combate y Secuencias (`heroe.atacar()`)",
+    "story": {
+        "es": "Un travieso Chaneque (Alux) ha bloqueado el sendero hacia el observatorio de Chichén Itzá. ¡Derrótalo y recupera el Cacao Sagrado!",
+        "en": "A mischievous Chaneque (Alux) has blocked the trail to the Chichén Itzá observatory. Defeat it and recover the Sacred Cacao!"
+    },
+    "concept": {
+        "es": "Combate y Secuencias (`heroe.atacar()`)",
+        "en": "Combat & Sequences (`hero.attack()`)"
+    },
     "gridWidth": 7,
     "gridHeight": 5,
     "heroStart": {
@@ -75,7 +84,13 @@
     "starterCodeEn": "// Move up to the Chaneque, attack it, and continue to the altar\nhero.moveRight()\nhero.attack()\n",
     "optimalLines": 5,
     "hints": {
-        "hint9yo": "Primero avanza 1 paso a la derecha, usa `heroe.atacar()` para vencer al Chaneque y luego avanza 3 pasos más a la derecha.",
-        "hint12yo": "En modo Tlatoani el Chaneque tiene más vida: atácalo dos veces seguidas o usa un bucle antes de avanzar a (5, 2)."
+        "hint9yo": {
+            "es": "Primero avanza 1 paso a la derecha, usa `heroe.atacar()` para vencer al Chaneque y luego avanza 3 pasos más a la derecha.",
+            "en": "First move 1 step right, use `hero.attack()` to defeat the Chaneque, and then move 3 more steps right."
+        },
+        "hint12yo": {
+            "es": "En modo Tlatoani el Chaneque tiene más vida: atácalo dos veces seguidas o usa un bucle antes de avanzar a (5, 2).",
+            "en": "In Tlatoani mode the Chaneque has more health: attack it twice in a row or use a loop before moving to (5, 2)."
+        }
     }
 }

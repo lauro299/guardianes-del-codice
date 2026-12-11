@@ -1,10 +1,19 @@
 {
     "id": "01_mexica_despertar_jaguar",
     "number": 1,
-    "title": "1. El Despertar del Guerrero Jaguar",
+    "title": {
+        "es": "1. El Despertar del Guerrero Jaguar",
+        "en": "1. Awakening of the Jaguar Warrior"
+    },
     "civilization": "MEXICA",
-    "story": "En la gran calzada de Tenochtitlan, Balam debe recoger las dos piedras de Chalchihuitl (Jade) y llegar al Altar del Sol.",
-    "concept": "Secuencias básicas (Moverse paso a paso)",
+    "story": {
+        "es": "En la gran calzada de Tenochtitlan, Balam debe recoger las dos piedras de Chalchihuitl (Jade) y llegar al Altar del Sol.",
+        "en": "On the great causeway of Tenochtitlan, Balam must collect both Chalchihuitl (Jade) stones and reach the Sun Altar."
+    },
+    "concept": {
+        "es": "Secuencias básicas (Moverse paso a paso)",
+        "en": "Basic sequences (Moving step by step)"
+    },
     "gridWidth": 7,
     "gridHeight": 5,
     "heroStart": {
@@ -150,7 +159,13 @@
     "starterCodeEn": "// Move Balam 4 steps right to the Sun Altar\nhero.moveRight()\nhero.moveRight()\n",
     "optimalLines": 2,
     "hints": {
-        "hint9yo": "Necesitas avanzar 4 casillas hacia la derecha por la calzada central. ¡Agrega dos veces más `heroe.derecha()` o usa `heroe.derecha(4)`!",
-        "hint12yo": "Para ganar 3 estrellas de jade, usa `heroe.derecha(4)` o un bucle `repetir(4) { heroe.derecha() }`."
+        "hint9yo": {
+            "es": "Necesitas avanzar 4 casillas hacia la derecha por la calzada central. ¡Agrega dos veces más `heroe.derecha()` o usa `heroe.derecha(4)`!",
+            "en": "You need to move 4 tiles right along the center causeway. Add two more `hero.moveRight()` calls or use `hero.moveRight(4)`!"
+        },
+        "hint12yo": {
+            "es": "Para ganar 3 estrellas de jade, usa `heroe.derecha(4)` o un bucle `repetir(4) { heroe.derecha() }`.",
+            "en": "To earn 3 jade stars, use `hero.moveRight(4)` or a loop `repeat(4) { hero.moveRight() }`."
+        }
     }
 }
