@@ -1,8 +1,8 @@
 {
-  "buildId": "4cd8af026364",
+  "buildId": "90ccb9a92f73",
   "files": [
     {"url": "658820f72b4617efb380.wasm", "hash": "08e904ec38a6a81a"},
-    {"url": "6c7aeabc53c5318c7a7c.wasm", "hash": "fa2c3a69ab0b5552"},
+    {"url": "a4ce10110f8534faa926.wasm", "hash": "55221bc67e732ba5"},
     {"url": "apple-touch-icon.png", "hash": "6816f40e0a572e62"},
     {"url": "composeResources/kids_programmings.composeapp.generated.resources/drawable/camazotz.png", "hash": "f14f53329d31741c"},
     {"url": "composeResources/kids_programmings.composeapp.generated.resources/drawable/camazotz_attack.png", "hash": "057b8163d7033216"},
@@ -175,15 +175,15 @@
     {"url": "composeResources/kids_programmings.composeapp.generated.resources/files/typing/words_es.json", "hash": "fb54d21c4f516df9"},
     {"url": "composeResources/kids_programmings.composeapp.generated.resources/files/video/intro.mp4", "hash": "0d7b1c3a284075f1"},
     {"url": "composeResources/kids_programmings.composeapp.generated.resources/files/video/intro_poster.webp", "hash": "533f18d4c7415575"},
-    {"url": "composeResources/kids_programmings.composeapp.generated.resources/values-en/strings.commonMain.cvr", "hash": "14bb22df56aa7d00"},
-    {"url": "composeResources/kids_programmings.composeapp.generated.resources/values/strings.commonMain.cvr", "hash": "b90a8cbe7a7611a3"},
+    {"url": "composeResources/kids_programmings.composeapp.generated.resources/values-en/strings.commonMain.cvr", "hash": "6d937440ac42d790"},
+    {"url": "composeResources/kids_programmings.composeapp.generated.resources/values/strings.commonMain.cvr", "hash": "fc561ddec2589918"},
     {"url": "favicon.ico", "hash": "d2195fc37e7d19ca"},
     {"url": "icon-192.png", "hash": "85de4cb1d6616a4b"},
     {"url": "icon-512.png", "hash": "74b90fc15b72ec37"},
     {"url": "icon-maskable-512.png", "hash": "b2631785c4c9b8ab"},
-    {"url": "index.html", "hash": "9eede1a87ec3aa31"},
+    {"url": "index.html", "hash": "d8719a8886a8c46e"},
     {"url": "manifest.webmanifest", "hash": "02c3788baeefa828"},
-    {"url": "webApp.js", "hash": "84cd905e511f90ab"},
+    {"url": "webApp.js", "hash": "6e7938430ae54b9f"},
     {"url": "webApp.js.LICENSE.txt", "hash": "85a703daf937b69e"}
   ]
 }
