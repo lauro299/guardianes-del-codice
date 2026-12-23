@@ -1,7 +1,7 @@
 // Service worker for the web Player: offline play after the first visit, and deploys picked up on the next launch.
-// Generated into the distribution by `:webApp:generatePrecache`, which replaces 90ccb9a92f73 (a hash of every file),
+// Generated into the distribution by `:webApp:generatePrecache`, which replaces 62f116bcb9da (a hash of every file),
 // so each deploy changes this file and the browser installs the new version.
-const BUILD_ID = "90ccb9a92f73";
+const BUILD_ID = "62f116bcb9da";
 const CACHE_PREFIX = "codice-";
 const CACHE = CACHE_PREFIX + BUILD_ID;
 const MANIFEST = "precache.json";

@@ -1,8 +1,8 @@
 {
-  "buildId": "90ccb9a92f73",
+  "buildId": "62f116bcb9da",
   "files": [
     {"url": "658820f72b4617efb380.wasm", "hash": "08e904ec38a6a81a"},
-    {"url": "a4ce10110f8534faa926.wasm", "hash": "55221bc67e732ba5"},
+    {"url": "8025d28ce0be417a4d38.wasm", "hash": "689ed2efa9ad595f"},
     {"url": "apple-touch-icon.png", "hash": "6816f40e0a572e62"},
     {"url": "composeResources/kids_programmings.composeapp.generated.resources/drawable/camazotz.png", "hash": "f14f53329d31741c"},
     {"url": "composeResources/kids_programmings.composeapp.generated.resources/drawable/camazotz_attack.png", "hash": "057b8163d7033216"},
@@ -183,7 +183,7 @@
     {"url": "icon-maskable-512.png", "hash": "b2631785c4c9b8ab"},
     {"url": "index.html", "hash": "d8719a8886a8c46e"},
     {"url": "manifest.webmanifest", "hash": "02c3788baeefa828"},
-    {"url": "webApp.js", "hash": "6e7938430ae54b9f"},
+    {"url": "webApp.js", "hash": "9de4f7bd6014659a"},
     {"url": "webApp.js.LICENSE.txt", "hash": "85a703daf937b69e"}
   ]
 }
