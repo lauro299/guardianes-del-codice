@@ -31,7 +31,7 @@
             isolation: isolate;
         }
 
-        #loading, #unsupported {
+        #loading, #unsupported, #unauthorized {
             position: fixed;
             inset: 0;
             background: #0f3d33;
@@ -47,17 +47,27 @@
             text-align: center;
         }
 
-        #loading h1, #unsupported h1 {
+        #loading h1, #unsupported h1, #unauthorized h1 {
             margin: 0;
             font-size: clamp(1.6rem, 5vw, 2.6rem);
             color: #e9c46a;
         }
 
-        #loading p, #unsupported p {
+        #loading p, #unsupported p, #unauthorized p {
             margin: 0;
             max-width: 32rem;
             font-size: 1.1rem;
             line-height: 1.5;
+        }
+
+        #unauthorized a {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 999px;
+            background: #e9c46a;
+            color: #0f3d33;
+            font-weight: 700;
+            text-decoration: none;
         }
 
         .glyph {
@@ -77,7 +87,7 @@
             to { transform: rotate(360deg); }
         }
 
-        #unsupported { display: none; }
+        #unsupported, #unauthorized { display: none; }
     </style>
 </head>
 <body>
@@ -94,6 +104,16 @@
         Firefox 120 o más nuevo, o Safari 18.2 o más nuevo. Pide a un adulto que actualice el navegador
         o que abra el juego en otro.
     </p>
+</div>
+
+<div id="unauthorized" role="alert">
+    <h1 id="unauthorized-title">Solo disponible en el sitio oficial</h1>
+    <p id="unauthorized-body">
+        Guardianes del Códice solo puede ejecutarse directamente desde su sitio oficial y no dentro de otra página.
+    </p>
+    <a id="unauthorized-link" href="https://lauro299.github.io/guardianes-del-codice/" target="_top" rel="noopener noreferrer">
+        Abrir en el sitio oficial
+    </a>
 </div>
 
 <script>
@@ -133,15 +153,43 @@
             var ls = document.getElementById("loading-subtitle");
             var ut = document.getElementById("unsupported-title");
             var ub = document.getElementById("unsupported-body");
+            var at = document.getElementById("unauthorized-title");
+            var ab = document.getElementById("unauthorized-body");
+            var al = document.getElementById("unauthorized-link");
             if (lt) lt.textContent = "Guardians of the Codex";
             if (ls) ls.textContent = "Opening the codex…";
             if (ut) ut.textContent = "This browser cannot open the game";
             if (ub) ub.textContent = "Guardians of the Codex needs a newer browser: Chrome or Edge 119 or newer, Firefox 120 or newer, or Safari 18.2 or newer. Ask an adult to update your browser or open the game in another one.";
+            if (at) at.textContent = "Official site required";
+            if (ab) ab.textContent = "Guardians of the Codex can only run directly from its official website and cannot be embedded inside another page.";
+            if (al) al.textContent = "Open official site";
         }
     })();
 
-    // Kotlin/Wasm needs WebAssembly GC. A tiny module declaring a GC struct type only validates where it's supported.
+    // Early origin & iframe gate (duplicated inside the compiled Wasm binary). In production builds,
+    // `:webApp:generatePrecache` replaces "false" with "false", blocking localhost too.
     (function () {
+        var allowLocalhost = "false" !== "false";
+        var framed = false;
+        try { framed = window.self !== window.top; } catch (e) { framed = true; }
+        var proto = String(window.location.protocol || "").toLowerCase();
+        var host = String(window.location.hostname || "").toLowerCase();
+        var path = String(window.location.pathname || "");
+        var isLocal = allowLocalhost && (proto === "http:" || proto === "https:") &&
+            (host === "localhost" || host === "127.0.0.1" || host === "[::1]");
+        var isOfficial = proto === "https:" && host === "lauro299.github.io" &&
+            (path === "/guardianes-del-codice" || path.indexOf("/guardianes-del-codice/") === 0);
+
+        if (framed || (!isOfficial && !isLocal)) {
+            window.__codiceOriginBlocked = true;
+            var loading = document.getElementById("loading");
+            if (loading) loading.remove();
+            var unauth = document.getElementById("unauthorized");
+            if (unauth) unauth.style.display = "flex";
+            return;
+        }
+
+        // Kotlin/Wasm needs WebAssembly GC. A tiny module declaring a GC struct type only validates where it's supported.
         var gcModule = new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 95, 1, 120, 0]);
         var supported = false;
         try {
@@ -172,7 +220,7 @@
     // precaching never delays the first paint. A new deploy installs as a waiting worker: the game is told through
     // `codiceUpdateWaiting` and the `codice-update-waiting` event, and the hub offers the reload.
     (function () {
-        if (!("serviceWorker" in navigator)) return;
+        if (window.__codiceOriginBlocked || !("serviceWorker" in navigator)) return;
         window.codiceUpdateWaiting = false;
 
         function announce(worker) {

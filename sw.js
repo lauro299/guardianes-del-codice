@@ -1,10 +1,17 @@
 // Service worker for the web Player: offline play after the first visit, and deploys picked up on the next launch.
-// Generated into the distribution by `:webApp:generatePrecache`, which replaces 62f116bcb9da (a hash of every file),
+// Generated into the distribution by `:webApp:generatePrecache`, which replaces d7cea9742f3a (a hash of every file),
 // so each deploy changes this file and the browser installs the new version.
-const BUILD_ID = "62f116bcb9da";
+const BUILD_ID = "d7cea9742f3a";
 const CACHE_PREFIX = "codice-";
 const CACHE = CACHE_PREFIX + BUILD_ID;
 const MANIFEST = "precache.json";
+const OFFICIAL_ORIGIN = "https://lauro299.github.io";
+const OFFICIAL_PATH_PREFIX = "/guardianes-del-codice/";
+
+function isAllowedOrigin() {
+    return self.location.origin === OFFICIAL_ORIGIN &&
+        self.location.pathname.startsWith(OFFICIAL_PATH_PREFIX);
+}
 
 const scoped = (path) => new URL(path, self.registration.scope).href;
 const INDEX_URLS = new Set([scoped("./"), scoped("index.html")]);
@@ -36,6 +43,7 @@ async function previousBuild() {
 }
 
 self.addEventListener("install", (event) => {
+    if (!isAllowedOrigin()) return;
     event.waitUntil((async () => {
         const cache = await caches.open(CACHE);
         const manifestResponse = await fetch(scoped(MANIFEST) + "?v=" + BUILD_ID, { cache: "no-store" });
@@ -74,6 +82,7 @@ self.addEventListener("message", (event) => {
 });
 
 self.addEventListener("fetch", (event) => {
+    if (!isAllowedOrigin()) return;
     const request = event.request;
     if (request.method !== "GET") return;
     const url = new URL(request.url);
